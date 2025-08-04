@@ -1,0 +1,668 @@
+.dashboard-page {
+  padding-bottom: 40px;
+}
+
+.dashboard-header {
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  margin-bottom: 10px;
+}
+
+.dashboard-header p {
+  color: #666;
+}
+
+.dashboard-tabs {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 30px;
+}
+
+.dashboard-tab {
+  padding: 12px 20px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dashboard-tab:hover {
+  color: #4a6fa5;
+}
+
+.dashboard-tab.active {
+  color: #4a6fa5;
+  border-bottom-color: #4a6fa5;
+}
+
+.dashboard-content {
+  margin-bottom: 40px;
+  min-height: 300px;
+}
+
+.dashboard-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.loading-spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-left-color: #4a6fa5;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.booking-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.booking-image {
+  width: 150px;
+  height: 100px;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.booking-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.booking-details {
+  flex: 1;
+}
+
+.booking-type {
+  display: inline-block;
+  background-color: #f0f4f8;
+  color: #4a6fa5;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+}
+
+.booking-title {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+}
+
+.booking-destination {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.booking-dates {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.booking-status {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.booking-status.confirmed {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.booking-status.completed {
+  background-color: #e8f5e9;
+  color: #388e3c;
+}
+
+.booking-status.canceled {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+
+.booking-actions {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  min-width: 120px;
+}
+
+.booking-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #4a6fa5;
+  margin-bottom: 5px;
+}
+
+.no-bookings {
+  text-align: center;
+  padding: 40px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.no-bookings h3 {
+  margin-bottom: 10px;
+}
+
+.no-bookings p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.dashboard-profile {
+  margin-top: 40px;
+}
+
+.dashboard-profile h2 {
+  margin-bottom: 20px;
+}
+
+.profile-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.profile-info {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.profile-field label {
+  display: block;
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.profile-field div {
+  font-weight: 500;
+}
+
+.membership-status {
+  display: inline-block;
+  background-color: #e3f2fd;
+  color: #1976d2;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Sub-tabs for specialized sections */
+.dashboard-sub-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.sub-tab-btn {
+  padding: 8px 16px;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: #666;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.sub-tab-btn:hover {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.sub-tab-btn.active {
+  background: #4a6fa5;
+  border-color: #4a6fa5;
+  color: white;
+}
+
+/* Overview section styles */
+.overview-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.overview-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+.stat-card h3 {
+  margin: 0 0 10px 0;
+  color: #131212;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #141414;
+  margin: 0;
+}
+
+.recent-bookings h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Specialized section headers */
+.section-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.section-header h3 {
+  font-size: 24px;
+  margin: 0 0 8px 0;
+  color: #333;
+}
+
+.section-header p {
+  color: #666;
+  margin: 0;
+}
+
+/* Flight tracking cards */
+.flights-tracking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.flight-tracking-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: box-shadow 0.2s ease;
+}
+
+.flight-tracking-card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.flight-info h4 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.flight-route {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.flight-route .arrow {
+  color: #4a6fa5;
+  font-size: 18px;
+}
+
+.flight-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.flight-detail {
+  display: flex;
+  flex-direction: column;
+}
+
+.flight-detail .label {
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.flight-detail .value {
+  font-weight: 500;
+  color: #333;
+}
+
+.flight-status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.flight-status.confirmed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.flight-status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.flight-status.cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Hotel tracking cards */
+.hotels-tracking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hotel-tracking-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: box-shadow 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.hotel-tracking-card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.hotel-card-content {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.hotel-image {
+  flex-shrink: 0;
+  width: 120px;
+  height: 80px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.hotel-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hotel-info {
+  flex: 1;
+}
+
+.hotel-info h4 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.hotel-location {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.hotel-dates {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 10px 0;
+}
+
+.hotel-dates .label {
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hotel-dates .value {
+  font-weight: 500;
+  color: #333;
+}
+
+.hotel-status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.hotel-status.confirmed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.hotel-status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.hotel-status.cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Package tracking cards */
+.packages-tracking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.package-tracking-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: box-shadow 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.package-tracking-card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.package-card-content {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.package-image {
+
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.package-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.package-info h4 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.destination {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.tour-dates, .guests {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 10px 0;
+}
+
+.tour-dates .label, .guests .label {
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tour-dates .value, .guests .value {
+  font-weight: 500;
+  color: #333;
+}
+
+.package-status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.package-status.confirmed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.package-status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.package-status.cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.package-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.package-actions .price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4a6fa5;
+}
+
+.package-actions .btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .overview-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .hotel-card-content {
+    flex-direction: column;
+  }
+  
+  .hotel-image {
+    width: 100%;
+    height: 120px;
+  }
+  
+  .dashboard-tabs {
+    flex-wrap: wrap;
+  }
+  
+  .dashboard-tab {
+    flex: 1;
+    min-width: 120px;
+    font-size: 14px;
+  }
+  
+  .dashboard-sub-tabs {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .overview-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .stat-number {
+    font-size: 24px;
+  }
+  
+  .dashboard-tab {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
